@@ -1,2 +1,3 @@
 ICT Lab 12 notes
 ICT Lab 12 notes
+Summary: Git tracks changes and GitHub shares them online.
